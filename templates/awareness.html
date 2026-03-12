@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jimma universitry portal </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, sans-serif;
+        }
+        body {
+            background: #f0f4f8;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .awareness-card {
+            background: white;
+            max-width: 800px;
+            border-radius: 32px;
+            box-shadow: 0 30px 50px rgba(0,20,40,0.2);
+            padding: 40px;
+            text-align: center;
+            border: 1px solid rgba(10,47,108,0.1);
+        }
+        .icon-header {
+            background: #018df9;
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            color: #f1c40f;
+            font-size: 3rem;
+            box-shadow: 0 10px 15px rgba(10,47,108,0.2);
+        }
+        h1 {
+            color: #018df9;
+            font-size: 2.3rem;
+            margin-bottom: 10px;
+        }
+        .subhead {
+            color: #5f6b7a;
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            border-bottom: 1px dashed #d0d9e8;
+            padding-bottom: 20px;
+        }
+        .info-grid {
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            margin: 30px 0;
+        }
+        .info-item {
+            display: flex;
+            gap: 15px;
+            align-items: flex-start;
+        }
+        .info-icon {
+            background: #e9eff7;
+            color: #018df9;
+            font-size: 1.5rem;
+            min-width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .info-text h3 {
+            color: #018df9;
+            margin-bottom: 8px;
+            font-size: 1.3rem;
+        }
+        .info-text p {
+            color: #2c3e50;
+            line-height: 1.5;
+        }
+        .btn-return {
+            background: 018df9;
+            color: white;
+            border: none;
+            padding: 16px 40px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 20px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: background 0.2s;
+            box-shadow: 0 8px 15px rgba(10,47,108,0.3);
+            text-decoration: none;
+        }
+        .btn-return:hover {
+            background: #018df9;
+        }
+        .footer-note {
+            margin-top: 30px;
+            font-size: 0.85rem;
+            color: #8a98aa;
+        }
+    </style>
+</head>
+<body>
+    <div class="awareness-card">
+        <div class="icon-header">
+            <i class="fas fa-shield-halos"></i>
+        </div>
+        <h1>Cybersecurity Training Result</h1>
+        <div class="subhead">You just participated in a simulated phishing attack</div>
+
+        <div class="info-grid">
+            <div class="info-item">
+                <div class="info-icon"><i class="fas fa-fish"></i></div>
+                <div class="info-text">
+                    <h3>What is phishing?</h3>
+                    <p>Phishing is a cyberattack where criminals impersonate legitimate institutions (like universities, banks, or companies) to trick you into revealing sensitive data – usernames, passwords, or credit card details.</p>
+                </div>
+            </div>
+            <div class="info-item">
+                <div class="info-icon"><i class="fas fa-mask"></i></div>
+                <div class="info-text">
+                    <h3>How attackers mimic login portals</h3>
+                    <p>They create fake websites that look almost identical to the real ones. The URL may be slightly misspelled (e.g., `universty-login.com` instead of `university.edu`). They often send urgent emails with links to these fake pages.</p>
+                </div>
+            </div>
+            <div class="info-item">
+                <div class="info-icon"><i class="fas fa-search"></i></div>
+                <div class="info-text">
+                    <h3>How to detect fake websites</h3>
+                    <p>Check the browser's address bar carefully. Look for HTTPS (padlock icon), but don't rely on it alone. Hover over links before clicking. Poor grammar, generic greetings, and unexpected requests are red flags.</p>
+                </div>
+            </div>
+            <div class="info-item">
+                <div class="info-icon"><i class="fas fa-globe"></i></div>
+                <div class="info-text">
+                    <h3>Always verify URLs and domains</h3>
+                    <p>Legitimate university portals use official domains (like `.edu`). If you're unsure, type the address manually instead of clicking a link. Contact the IT department if you suspect a phishing attempt.</p>
+                </div>
+            </div>
+        </div>
+
+        <a href="/" class="btn-return">
+            <i class="fas fa-arrow-left"></i> Return to Official Website
+        </a>
+
+        <div class="footer-note">
+            <i class="fas fa-info-circle"></i> This training did not store your credentials. They were sent to a secure Telegram channel for demonstration only.
+        </div>
+    </div>
+</body>
+</html>

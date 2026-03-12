@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JU Portal</title>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+      
+        .navbar {
+            background-color: #0277c6;  /* dark blue */
+            color: white;
+            display: flex;
+            align-items: center;
+            padding: 0 40px;
+            height: 60px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.1rem;
+            padding: 5px 0;
+        }
+        .nav-links a:hover {
+            border-bottom: 2px solid #f1c40f;
+        }
+
+        /* Main two-column layout */
+        .container {
+            display: flex;
+            max-width: 1200px;
+            margin: 30px auto;
+            gap: 30px;
+            padding: 0 20px;
+        }
+
+        /* LEFT COLUMN – announcements */
+        .left-col {
+            flex: 1.5;
+        }
+        .announcement-card {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 5px solid #0a2f6c;
+        }
+        .announcement-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #000000;
+            margin-bottom: 5px;
+        }
+        .announcement-date {
+            color: #228ee6;
+            font-weight: 500;
+            margin-bottom: 10px;
+            font-size: 0.95rem;
+        }
+        .announcement-desc {
+            color: #333;
+            margin-bottom: 15px;
+            line-height: 1.5;
+            font-size: 0.95rem;
+            text-align: justify;
+        }
+        .btn-detail {
+            background: #2c6cd2;
+            color: white;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: background 0.2s;
+        }
+        .btn-detail:hover {
+            background: #133e82;
+        }
+
+        /* RIGHT COLUMN – login card */
+        .right-col {
+            flex: 1;
+        }
+        .login-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            padding: 70px 75px;
+            text-align: center;
+        }
+        .login-card h2 {
+            color: #0a2f6c;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        .input-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+        .input-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+            color: #2c3e50;
+        }
+        .input-group input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #d0d9e8;
+            border-radius: 25px;
+            font-size: 1rem;
+            outline: none;
+            transition: border 0.2s;
+        }
+        .input-group input:focus {
+            border-color: #0a2f6c;
+            box-shadow: 0 0 0 3px rgba(10,47,108,0.1);
+        }
+        .btn-login {
+            background: #0a2f6c;
+            color: white;
+            border: none;
+            width: 100%;
+            padding: 12px;
+            border-radius: 25px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            margin: 10px 0 15px;
+            transition: background 0.2s;
+        }
+        .btn-login:hover {
+            background: #133e82;
+        }
+        .community-text {
+            color: #000000;
+            font-size: 1rem;
+            font-weight: 500;
+            margin-top: 10px;
+            border-top: 1px solid #eee;
+            padding-top: 15px;
+        }
+        .disclaimer {
+            font-size: 0.75rem;
+            color: #7f8c8d;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+    <div class="logo">
+        <img src="{{ url_for('static', filename='images/logo.png') }}" style="height: 50px;">
+    </div>
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Announcement</a></li>
+        <li><a href="#">Postgraduate</a></li>
+    </ul>
+</nav>
+
+    <!-- Main content -->
+    <div class="container">
+        <!-- LEFT: Announcements -->
+        <div class="left-col">
+            <!-- First announcement -->
+            <div class="announcement-card">
+                <div class="announcement-title">Call for application To all interested in Graduate Program studies</div>
+                <div class="announcement-date">February 14-2026</div>
+                <div class="announcement-desc">
+                    February12,2026 Call for application To all interested in Graduate Program studies! Jimma University hereby announces the admission of 2nd round applicants into various masters and PhD degree fields of training for the 2025/26 academic year. Accordingl
+                </div>
+                <button class="btn-detail">Show detail</button>
+            </div>
+
+            <!-- Second announcement -->
+            <div class="announcement-card">
+                <div class="announcement-title">Jimma University -ABH Partners Joint Academic Programs</div>
+                <div class="announcement-date">January21-2026</div>
+                <div class="announcement-desc" style="margin-bottom: 38px;"><!-- placeholder for spacing, no description in image --></div>
+                <button class="btn-detail">Show detail</button>
+            </div>
+        </div>
+
+        <!-- RIGHT: Login Card -->
+            <div class="login-card">
+                <div class="card-header">
+                   <img src="{{ url_for('static', filename='images/logo.png') }}" alt="JU Logo" style="width: 120px; height: 150px;">
+              </div>
+                <div class="community-text">
+                 <img src="" alt="">We are in the Community! <br> <br>Welcome to JU Portal System<br>
+                </div>
+                <form action="/login" method="POST" autocomplete="off"><br>
+    <div class="input-group">
+        <label>Username</label>
+        <input type="text" name="username" placeholder="Enter Username" required autocomplete="off">
+    </div>
+    <div class="input-group">
+        <label>Password</label>
+        <input type="password" name="password" placeholder="Enter Password" required autocomplete="new-password">
+    </div>
+    <button type="submit" class="btn-login">Login</button>
+</form>
+
+                <div class="disclaimer">
+                    <i class="fas fa-info-circle"></i> This is a cybersecurity training simulation.
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
